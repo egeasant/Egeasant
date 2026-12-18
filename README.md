@@ -76,7 +76,7 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=egeasant&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=3fb950&text_color=e6edf3" alt="Estatísticas do GitHub de Nicolas" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=egeasant&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=3fb950&text_color=e6edf3" alt="Estatísticas do GitHub de Nicolas" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=egeasant&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=e6edf3" alt="Linguagens mais usadas" />
 
 <br/>
