@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="170" viewBox="0 0 390 170" role="img">
+<rect width="100%" height="100%" rx="12" fill="#161b22"/>
+<rect x="1" y="1" width="388" height="168" rx="12" fill="none" stroke="#30363d"/>
+<rect x="0" y="0" width="5" height="170" rx="2" fill="#58a6ff"/>
+<text x="24" y="42" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="12" fill="#58a6ff">~/projetos</text>
+<text x="24" y="72" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" font-weight="700" fill="#e6edf3">Detector de Brute-Force SSH</text>
+<text x="24" y="98" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#8b949e">Monitora tentativas de login SSH e bloqueia</text>
+<text x="24" y="118" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#8b949e">origens suspeitas de forma automatizada.</text>
+<text x="24" y="148" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="12" fill="#58a6ff">Python · Linux · Logs · Firewall</text>
+</svg>

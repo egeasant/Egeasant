@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="70" viewBox="0 0 800 70" role="img">
+<rect width="100%" height="100%" rx="12" fill="#0d1117"/>
+<rect x="1" y="1" width="798" height="68" rx="12" fill="none" stroke="#30363d"/>
+<text x="400" y="34" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="14" fill="#3fb950">$ echo "obrigado pela visita"</text>
+<text x="400" y="56" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#8b949e">Aberto a oportunidades em infraestrutura, suporte N2, redes e segurança da informação.</text>
+</svg>

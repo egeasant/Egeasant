@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="180" viewBox="0 0 800 180" role="img">
+<rect width="100%" height="100%" rx="12" fill="#0d1117"/>
+<rect x="1" y="1" width="798" height="178" rx="12" fill="none" stroke="#30363d"/>
+<circle cx="36" cy="34" r="6" fill="#f85149"/><circle cx="58" cy="34" r="6" fill="#d29922"/><circle cx="80" cy="34" r="6" fill="#3fb950"/>
+<text x="104" y="39" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="13" fill="#8b949e">nicolas@egeasant: ~/perfil</text>
+<text x="36" y="88" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="34" font-weight="700" fill="#e6edf3">Nicolas Egea dos Santos</text>
+<text x="36" y="118" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="15" fill="#3fb950">$ Analista de Infraestrutura de TI | Suporte N2 | Segurança da Informação</text>
+<text x="36" y="148" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#8b949e">Taboão da Serra/SP · 5+ anos em TI · quase 4 anos em suporte N2 · ADS UniFECAF (2028)</text>
+<rect x="36" y="158" width="64" height="3" rx="1.5" fill="#58a6ff"/><rect x="106" y="158" width="32" height="3" rx="1.5" fill="#3fb950"/>
+</svg>
