@@ -76,8 +76,16 @@
 
 <div align="center">
 
-![Estatísticas do GitHub de Nicolas](https://github-readme-stats.vercel.app/api?username=egeasant&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=3fb950&text_color=e6edf3)
-![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=egeasant&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=e6edf3)
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=egeasant&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=3fb950&text_color=e6edf3" alt="Estatísticas do GitHub de Nicolas" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=egeasant&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=e6edf3" alt="Linguagens mais usadas" />
+
+<br/>
+
+<img src="https://ghchart.rshah.org/3fb950/egeasant" alt="Contribuições no último ano" />
+
+<br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=egeasant&theme=tokyonight&hide_border=true&background=0d1117&ring=3fb950&fire=58a6ff&currStreakLabel=58a6ff" alt="Sequência de contribuições" />
 
 </div>
 
